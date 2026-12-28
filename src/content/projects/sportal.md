@@ -4,6 +4,14 @@ tagline: A live football tracker that also runs the TV wall.
 stack: [TypeScript, Effect, React, Electron, WebSocket]
 repo: https://github.com/Chazzychouse/sportal
 order: 3
+highlights:
+  - >-
+    TypeScript monorepo combining a Node WebSocket hub, React web client, and Electron
+    multi-tile desktop shell that controls live broadcast windows without touching video DRM.
+  - >-
+    Benchmarked ESPN live feeds across 382 NFL plays to cut median score latency from 41 s to
+    28 s, with schema-validated ingestion, out-of-order state reconciliation, and configurable
+    per-tile spoiler delays.
 ---
 
 ## The problem

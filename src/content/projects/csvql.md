@@ -4,6 +4,14 @@ tagline: SQL for spreadsheets, in the terminal.
 stack: [Go, Bubble Tea, sqlparser, excelize]
 repo: https://github.com/Chazzychouse/csvQL
 order: 2
+highlights:
+  - >-
+    Go CLI and Bubble Tea terminal UI that queries CSV files, directories, and multi-sheet
+    Excel workbooks with SQL, featuring virtual scrolling, schema inspection, and query
+    autocomplete.
+  - >-
+    Built on a real SQL AST evaluator with automatic header detection, column type inference,
+    and built-in unpivoting for wide spreadsheet data.
 ---
 
 ## The problem

@@ -31,7 +31,8 @@ const githubLabel = resume.github.replace(/^https:\/\//, "");
           <ul class="roles">
             {job.roles.map((role) => (
               <li>
-                {role.title} <span class="dates">{formatRange(role.start, role.end)}</span>
+                <span>{role.title}</span>
+                <span class="dates">{formatRange(role.start, role.end)}</span>
               </li>
             ))}
           </ul>

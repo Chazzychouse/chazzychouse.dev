@@ -4,6 +4,10 @@ tagline: A native desktop music player in Rust, in the spirit of classic iTunes.
 stack: [Rust, GPUI, rodio, lofty]
 repo: https://github.com/Chazzychouse/gpui-tunes
 order: 4
+highlights:
+  - >-
+    Two-crate Rust workspace separating library scanning, queries, queue management, and
+    multi-format playback (tunes-core) from GPU-rendered GPUI desktop views.
 ---
 
 ## The problem

@@ -4,6 +4,10 @@ tagline: A Linux daemon that counts your keystrokes straight from the kernel.
 stack: [Go, Linux evdev, GTK 4, systemd]
 repo: https://github.com/Chazzychouse/bongocat
 order: 5
+highlights:
+  - >-
+    Go systemd user service reading raw Linux evdev input events across Wayland and X11 to
+    push real-time counts to Waybar alongside a GTK 4 on-screen key overlay.
 ---
 
 ## The problem

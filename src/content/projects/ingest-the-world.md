@@ -1,25 +1,20 @@
 ---
 title: Ingest the World
-tagline: A geospatial data platform where the database decides who sees what.
+tagline: Geospatial data ingestion, metadata catalog, and search platform.
 stack: [Python, FastAPI, PostgreSQL/PostGIS, React, TypeScript, Terraform, Azure]
 repo: https://github.com/Chazzychouse/ingest-the-world
 order: 1
 highlights:
   - >-
-    Platform that ingests geospatial files of any size (sensor readings up to multi-GB rasters,
-    point clouds and 3D models), routes each to the right store, extracts searchable metadata,
-    and serves it through a STAC-style search API.
+    Ingests geospatial files from small sensor payloads to multi-GB rasters, point clouds, and
+    3D models via signed uploads, asynchronous workers, and a PostGIS STAC search API.
   - >-
-    Put authorization in the database: one SQL function decides who can read what, attribute
-    (clearance) based and enforced on every query, with an audit event for every catalog access.
+    Enforces attribute-based access control directly in PostgreSQL via a shared SQL
+    authorization function, recording an audit event on every catalog read.
   - >-
-    Wrote the platform's guarantees as numbered invariants and tested them with Hypothesis state
-    machines that drive the real API and Postgres. Fault-injecting fakes are checked against
-    Azurite and the Service Bus emulator, and mutation testing proves the suite catches planted
-    bugs.
-  - >-
-    One Terraform module deploys to both commercial Azure and Azure Government. Login uses
-    provider-neutral OIDC (Keycloak locally, Entra in the cloud).
+    Verified with Hypothesis stateful tests against the live API and Postgres, behavioral
+    emulator checks (Azurite, Service Bus), and mutation testing; deployed to Azure and Azure
+    Government with a single Terraform module and OIDC authentication.
 ---
 
 ## The problem

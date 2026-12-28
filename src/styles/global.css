@@ -72,6 +72,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .lede { font-size: 1.25rem; }
 .meta, .stack, .dates { color: var(--muted); font-family: var(--sans); font-size: 0.9rem; }
+.stack a { white-space: nowrap; }
 
 .project-list { margin: 0; padding: 0; list-style: none; }
 .project-list li { padding-block: 1rem; border-top: 1px solid var(--rule); }
@@ -79,6 +80,13 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .project-list p { margin: 0.25rem 0 0; }
 
 .roles { margin: 0 0 0.5rem; padding: 0; list-style: none; }
+.roles li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
 
 main img { max-width: 100%; height: auto; }
 
